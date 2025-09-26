@@ -1,2 +1,2 @@
 # pull-request
-In this repository we will reate different pull requests
+In this repository we will create different pull requests
